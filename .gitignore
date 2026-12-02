@@ -1,0 +1,13 @@
+# Discord Bot Config (contains token)
+config.js
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# Runtime artifacts
+dist/
+build/
+*.tmpl
